@@ -1,5 +1,69 @@
 [
     {
+        "verbo": "imaginarse",
+        "presente": [
+            "me imagino",
+            "te imaginas",
+            "se imagina",
+            "nos imaginamos",
+            "os imagináis",
+            "se imaginan"
+        ],
+        "preterito-perfecto": [
+            "me he imaginado",
+            "te has imaginado",
+            "se ha imaginado",
+            "nos hemos imaginado",
+            "os habéis imaginado",
+            "se han imaginado"
+        ],
+        "preterito-indefinido": [
+            "me imaginé",
+            "te imaginaste",
+            "se imaginó",
+            "nos imaginamos",
+            "os imaginasteis",
+            "se imaginaron"
+        ],
+        "preterito-imperfecto": [
+            "me imaginaba",
+            "te imaginabas",
+            "se imaginaba",
+            "nos imaginábamos",
+            "os imaginabais",
+            "se imaginaban"
+        ],
+        "futuro-simple": [
+            "me imaginaré",
+            "te imaginarás",
+            "se imaginará",
+            "nos imaginaremos",
+            "os imaginaréis",
+            "se imaginarán"
+        ],
+        "presente-progresivo": [
+            "me estoy imaginando",
+            "te estás imaginando",
+            "se está imaginando",
+            "nos estamos imaginando",
+            "os estáis imaginando",
+            "se están imaginando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "imagínate",
+            "usted": "imagínese",
+            "vosotros": "imaginaos",
+            "ustedes": "imagínense"
+        },
+        "imperativo-negativo": {
+            "tú": "no te imagines",
+            "usted": "no se imagine",
+            "vosotros": "no os imaginéis",
+            "ustedes": "no se imaginen"
+        },
+        "dutch": "zich voorstellen"
+    },
+    {
         "verbo": "graduarse",
         "presente": [
             "me gradúo",
@@ -27645,7 +27709,7 @@
             "vosotros": "no imaginéis",
             "ustedes": "no imaginen"
         },
-        "dutch": "voorstellen, zich voorstellen, verbeelden"
+        "dutch": "voorstellen, voorstellen, verbeelden"
     },
     {
         "verbo": "conectar",
