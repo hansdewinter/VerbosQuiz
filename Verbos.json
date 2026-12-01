@@ -1,5 +1,69 @@
 [
     {
+        "verbo": "graduarse",
+        "presente": [
+            "me gradúo",
+            "te gradúas",
+            "se gradúa",
+            "nos graduamos",
+            "os graduáis",
+            "se gradúan"
+        ],
+        "preterito-perfecto": [
+            "me he graduado",
+            "te has graduado",
+            "se ha graduado",
+            "nos hemos graduado",
+            "os habéis graduado",
+            "se han graduado"
+        ],
+        "preterito-indefinido": [
+            "me gradué",
+            "te graduaste",
+            "se graduó",
+            "nos graduamos",
+            "os graduasteis",
+            "se graduaron"
+        ],
+        "preterito-imperfecto": [
+            "me graduaba",
+            "te graduabas",
+            "se graduaba",
+            "nos graduábamos",
+            "os graduabais",
+            "se graduaban"
+        ],
+        "futuro-simple": [
+            "me graduaré",
+            "te graduarás",
+            "se graduará",
+            "nos graduaremos",
+            "os graduaréis",
+            "se graduarán"
+        ],
+        "presente-progresivo": [
+            "me estoy graduando",
+            "te estás graduando",
+            "se está graduando",
+            "nos estamos graduando",
+            "os estáis graduando",
+            "se están graduando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "gradúate",
+            "usted": "gradúese",
+            "vosotros": "graduaos",
+            "ustedes": "gradúense"
+        },
+        "imperativo-negativo": {
+            "tú": "no te gradúes",
+            "usted": "no se gradúe",
+            "vosotros": "no os graduéis",
+            "ustedes": "no se gradúen"
+        },
+        "dutch": "afstuderen, gradueren"
+    },
+    {
         "verbo": "localizar",
         "presente": [
             "localizo",
