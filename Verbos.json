@@ -125,7 +125,7 @@
             "vosotros": "no os graduéis",
             "ustedes": "no se gradúen"
         },
-        "dutch": "afstuderen, gradueren"
+        "dutch": "afstuderen, gradueren (algemene graad)"
     },
     {
         "verbo": "localizar",
@@ -701,7 +701,7 @@
             "vosotros": "no os licenciéis",
             "ustedes": "no se licencien"
         },
-        "dutch": "afstuderen"
+        "dutch": "afstuderen als licentiaat"
     },
     {
         "verbo": "solicitar",
