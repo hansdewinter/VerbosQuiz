@@ -434,10 +434,10 @@
             "se están extinguiendo"
         ],
         "imperativo-afirmativo": {
-            "tú": "extinguete",
-            "usted": "extinga",
+            "tú": "extínguete",
+            "usted": "extíngase",
             "vosotros": "extinguíos",
-            "ustedes": "extingan"
+            "ustedes": "extínganse"
         },
         "imperativo-negativo": {
             "tú": "no te extingas",
