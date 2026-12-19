@@ -1,5 +1,1477 @@
 [
     {
+        "verbo": "contaminar",
+        "presente": [
+            "contamino",
+            "contaminas",
+            "contamina",
+            "contaminamos",
+            "contamináis",
+            "contaminan"
+        ],
+        "preterito-perfecto": [
+            "he contaminado",
+            "has contaminado",
+            "ha contaminado",
+            "hemos contaminado",
+            "habéis contaminado",
+            "han contaminado"
+        ],
+        "preterito-indefinido": [
+            "contaminé",
+            "contaminaste",
+            "contaminó",
+            "contaminamos",
+            "contaminasteis",
+            "contaminaron"
+        ],
+        "preterito-imperfecto": [
+            "contaminaba",
+            "contaminabas",
+            "contaminaba",
+            "contaminábamos",
+            "contaminabais",
+            "contaminaban"
+        ],
+        "futuro-simple": [
+            "contaminaré",
+            "contaminarás",
+            "contaminará",
+            "contaminaremos",
+            "contaminaréis",
+            "contaminarán"
+        ],
+        "presente-progresivo": [
+            "estoy contaminando",
+            "estás contaminando",
+            "está contaminando",
+            "estamos contaminando",
+            "estáis contaminando",
+            "están contaminando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "contamina",
+            "usted": "contamine",
+            "vosotros": "contaminad",
+            "ustedes": "contaminen"
+        },
+        "imperativo-negativo": {
+            "tú": "no contamines",
+            "usted": "no contamine",
+            "vosotros": "no contaminéis",
+            "ustedes": "no contaminen"
+        },
+        "dutch": "vervuilen"
+    },
+    {
+        "verbo": "interpretar",
+        "presente": [
+            "interpreto",
+            "interpretas",
+            "interpreta",
+            "interpretamos",
+            "interpretáis",
+            "interpretan"
+        ],
+        "preterito-perfecto": [
+            "he interpretado",
+            "has interpretado",
+            "ha interpretado",
+            "hemos interpretado",
+            "habéis interpretado",
+            "han interpretado"
+        ],
+        "preterito-indefinido": [
+            "interpreté",
+            "interpretaste",
+            "interpretó",
+            "interpretamos",
+            "interpretasteis",
+            "interpretaron"
+        ],
+        "preterito-imperfecto": [
+            "interpretaba",
+            "interpretabas",
+            "interpretaba",
+            "interpretábamos",
+            "interpretabais",
+            "interpretaban"
+        ],
+        "futuro-simple": [
+            "interpretaré",
+            "interpretarás",
+            "interpretará",
+            "interpretaremos",
+            "interpretaréis",
+            "interpretarán"
+        ],
+        "presente-progresivo": [
+            "estoy interpretando",
+            "estás interpretando",
+            "está interpretando",
+            "estamos interpretando",
+            "estáis interpretando",
+            "están interpretando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "interpreta",
+            "usted": "interprete",
+            "vosotros": "interpretad",
+            "ustedes": "interpreten"
+        },
+        "imperativo-negativo": {
+            "tú": "no interpretes",
+            "usted": "no interprete",
+            "vosotros": "no interpretéis",
+            "ustedes": "no interpreten"
+        },
+        "dutch": "interpreteren"
+    },
+    {
+        "verbo": "garantizar",
+        "presente": [
+            "garantizo",
+            "garantizas",
+            "garantiza",
+            "garantizamos",
+            "garantizáis",
+            "garantizan"
+        ],
+        "preterito-perfecto": [
+            "he garantizado",
+            "has garantizado",
+            "ha garantizado",
+            "hemos garantizado",
+            "habéis garantizado",
+            "han garantizado"
+        ],
+        "preterito-indefinido": [
+            "garanticé",
+            "garantizaste",
+            "garantizó",
+            "garantizamos",
+            "garantizasteis",
+            "garantizaron"
+        ],
+        "preterito-imperfecto": [
+            "garantizaba",
+            "garantizabas",
+            "garantizaba",
+            "garantizábamos",
+            "garantizabais",
+            "garantizaban"
+        ],
+        "futuro-simple": [
+            "garantizaré",
+            "garantizarás",
+            "garantizará",
+            "garantizaremos",
+            "garantizaréis",
+            "garantizarán"
+        ],
+        "presente-progresivo": [
+            "estoy garantizando",
+            "estás garantizando",
+            "está garantizando",
+            "estamos garantizando",
+            "estáis garantizando",
+            "están garantizando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "garantiza",
+            "usted": "garantice",
+            "vosotros": "garantizad",
+            "ustedes": "garanticen"
+        },
+        "imperativo-negativo": {
+            "tú": "no garantices",
+            "usted": "no garantice",
+            "vosotros": "no garanticéis",
+            "ustedes": "no garanticen"
+        },
+        "dutch": "waarborgen, garanderen"
+    },
+    {
+        "verbo": "tratarse",
+        "presente": [
+            "me trato",
+            "te tratas",
+            "se trata",
+            "nos tratamos",
+            "os tratáis",
+            "se tratan"
+        ],
+        "preterito-perfecto": [
+            "me he tratado",
+            "te has tratado",
+            "se ha tratado",
+            "nos hemos tratado",
+            "os habéis tratado",
+            "se han tratado"
+        ],
+        "preterito-indefinido": [
+            "me traté",
+            "te trataste",
+            "se trató",
+            "nos tratamos",
+            "os tratasteis",
+            "se trataron"
+        ],
+        "preterito-imperfecto": [
+            "me trataba",
+            "te tratabas",
+            "se trataba",
+            "nos tratábamos",
+            "os tratabais",
+            "se trataban"
+        ],
+        "futuro-simple": [
+            "me trataré",
+            "te tratarás",
+            "se tratará",
+            "nos trataremos",
+            "os trataréis",
+            "se tratarán"
+        ],
+        "presente-progresivo": [
+            "me estoy tratando",
+            "te estás tratando",
+            "se está tratando",
+            "nos estamos tratando",
+            "os estáis tratando",
+            "se están tratando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "trátate",
+            "usted": "trátese",
+            "vosotros": "trataos",
+            "ustedes": "trátense"
+        },
+        "imperativo-negativo": {
+            "tú": "no te trates",
+            "usted": "no se trate",
+            "vosotros": "no os tratéis",
+            "ustedes": "no se traten"
+        },
+        "dutch": "handelen over, sprake zijn van"
+    },
+    {
+        "verbo": "referirse",
+        "presente": [
+            "me refiero",
+            "te refieres",
+            "se refiere",
+            "nos referimos",
+            "os referís",
+            "se refieren"
+        ],
+        "preterito-perfecto": [
+            "me he referido",
+            "te has referido",
+            "se ha referido",
+            "nos hemos referido",
+            "os habéis referido",
+            "se han referido"
+        ],
+        "preterito-indefinido": [
+            "me referí",
+            "te referiste",
+            "se refirió",
+            "nos referimos",
+            "os referisteis",
+            "se refirieron"
+        ],
+        "preterito-imperfecto": [
+            "me refería",
+            "te referías",
+            "se refería",
+            "nos referíamos",
+            "os referíais",
+            "se referían"
+        ],
+        "futuro-simple": [
+            "me referiré",
+            "te referirás",
+            "se referirá",
+            "nos referiremos",
+            "os referiréis",
+            "se referirán"
+        ],
+        "presente-progresivo": [
+            "me estoy refiriendo",
+            "te estás refiriendo",
+            "se está refiriendo",
+            "nos estamos refiriendo",
+            "os estáis refiriendo",
+            "se están refiriendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "refiérete",
+            "usted": "refiérase",
+            "vosotros": "referíos",
+            "ustedes": "refiéranse"
+        },
+        "imperativo-negativo": {
+            "tú": "no te refieras",
+            "usted": "no se refiera",
+            "vosotros": "no os refiráis",
+            "ustedes": "no se refieran"
+        },
+        "dutch": "zich verwijzen naar, zich refereren naar"
+    },
+    {
+        "verbo": "asistir",
+        "presente": [
+            "asisto",
+            "asistes",
+            "asiste",
+            "asistimos",
+            "asistís",
+            "asisten"
+        ],
+        "preterito-perfecto": [
+            "he asistido",
+            "has asistido",
+            "ha asistido",
+            "hemos asistido",
+            "habéis asistido",
+            "han asistido"
+        ],
+        "preterito-indefinido": [
+            "asistí",
+            "asististe",
+            "asistió",
+            "asistimos",
+            "asististeis",
+            "asistieron"
+        ],
+        "preterito-imperfecto": [
+            "asistía",
+            "asistías",
+            "asistía",
+            "asistíamos",
+            "asistíais",
+            "asistían"
+        ],
+        "futuro-simple": [
+            "asistiré",
+            "asistirás",
+            "asistirá",
+            "asistiremos",
+            "asistiréis",
+            "asistirán"
+        ],
+        "presente-progresivo": [
+            "estoy asistiendo",
+            "estás asistiendo",
+            "está asistiendo",
+            "estamos asistiendo",
+            "estáis asistiendo",
+            "están asistiendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "asiste",
+            "usted": "asista",
+            "vosotros": "asistid",
+            "ustedes": "asistan"
+        },
+        "imperativo-negativo": {
+            "tú": "no asistas",
+            "usted": "no asista",
+            "vosotros": "no asistáis",
+            "ustedes": "no asistan"
+        },
+        "dutch": "bijwonen, meemaken"
+    },
+    {
+        "verbo": "extinguirse",
+        "presente": [
+            "me extingo",
+            "te extingues",
+            "se extingue",
+            "nos extinguimos",
+            "os extinguís",
+            "se extinguen"
+        ],
+        "preterito-perfecto": [
+            "me he extinguido",
+            "te has extinguido",
+            "se ha extinguido",
+            "nos hemos extinguido",
+            "os habéis extinguido",
+            "se han extinguido"
+        ],
+        "preterito-indefinido": [
+            "me extinguí",
+            "te extinguiste",
+            "se extinguió",
+            "nos extinguimos",
+            "os extinguisteis",
+            "se extinguieron"
+        ],
+        "preterito-imperfecto": [
+            "me extinguía",
+            "te extinguías",
+            "se extinguía",
+            "nos extinguíamos",
+            "os extinguíais",
+            "se extinguían"
+        ],
+        "futuro-simple": [
+            "me extinguiré",
+            "te extinguirás",
+            "se extinguirá",
+            "nos extinguiremos",
+            "os extinguiréis",
+            "se extinguirán"
+        ],
+        "presente-progresivo": [
+            "me estoy extinguiendo",
+            "te estás extinguiendo",
+            "se está extinguiendo",
+            "nos estamos extinguiendo",
+            "os estáis extinguiendo",
+            "se están extinguiendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "extinguete",
+            "usted": "extinga",
+            "vosotros": "extinguíos",
+            "ustedes": "extingan"
+        },
+        "imperativo-negativo": {
+            "tú": "no te extingas",
+            "usted": "no se extinga",
+            "vosotros": "no os extingáis",
+            "ustedes": "no se extingan"
+        },
+        "dutch": "uitsterven, uitdoven"
+    },
+    {
+        "verbo": "aumentar",
+        "presente": [
+            "aumento",
+            "aumentas",
+            "aumenta",
+            "aumentamos",
+            "aumentáis",
+            "aumentan"
+        ],
+        "preterito-perfecto": [
+            "he aumentado",
+            "has aumentado",
+            "ha aumentado",
+            "hemos aumentado",
+            "habéis aumentado",
+            "han aumentado"
+        ],
+        "preterito-indefinido": [
+            "aumenté",
+            "aumentaste",
+            "aumentó",
+            "aumentamos",
+            "aumentasteis",
+            "aumentaron"
+        ],
+        "preterito-imperfecto": [
+            "aumentaba",
+            "aumentabas",
+            "aumentaba",
+            "aumentábamos",
+            "aumentabais",
+            "aumentaban"
+        ],
+        "futuro-simple": [
+            "aumentaré",
+            "aumentarás",
+            "aumentará",
+            "aumentaremos",
+            "aumentaréis",
+            "aumentarán"
+        ],
+        "presente-progresivo": [
+            "estoy aumentando",
+            "estás aumentando",
+            "está aumentando",
+            "estamos aumentando",
+            "estáis aumentando",
+            "están aumentando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "aumenta",
+            "usted": "aumente",
+            "vosotros": "aumentad",
+            "ustedes": "aumenten"
+        },
+        "imperativo-negativo": {
+            "tú": "no aumentes",
+            "usted": "no aumente",
+            "vosotros": "no aumentéis",
+            "ustedes": "no aumenten"
+        },
+        "dutch": "verhogen, toenemen"
+    },
+    {
+        "verbo": "frenar",
+        "presente": [
+            "freno",
+            "frenas",
+            "frena",
+            "frenamos",
+            "frenáis",
+            "frenan"
+        ],
+        "preterito-perfecto": [
+            "he frenado",
+            "has frenado",
+            "ha frenado",
+            "hemos frenado",
+            "habéis frenado",
+            "han frenado"
+        ],
+        "preterito-indefinido": [
+            "frené",
+            "frenaste",
+            "frenó",
+            "frenamos",
+            "frenasteis",
+            "frenaron"
+        ],
+        "preterito-imperfecto": [
+            "frenaba",
+            "frenabas",
+            "frenaba",
+            "frenábamos",
+            "frenabais",
+            "frenaban"
+        ],
+        "futuro-simple": [
+            "frenaré",
+            "frenarás",
+            "frenará",
+            "frenaremos",
+            "frenaréis",
+            "frenarán"
+        ],
+        "presente-progresivo": [
+            "estoy frenando",
+            "estás frenando",
+            "está frenando",
+            "estamos frenando",
+            "estáis frenando",
+            "están frenando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "frena",
+            "usted": "frene",
+            "vosotros": "frenad",
+            "ustedes": "frenen"
+        },
+        "imperativo-negativo": {
+            "tú": "no frenes",
+            "usted": "no frene",
+            "vosotros": "no frenéis",
+            "ustedes": "no frenen"
+        },
+        "dutch": "(af)remmen"
+    },
+    {
+        "verbo": "cargar",
+        "presente": [
+            "cargo",
+            "cargas",
+            "carga",
+            "cargamos",
+            "cargáis",
+            "cargan"
+        ],
+        "preterito-perfecto": [
+            "he cargado",
+            "has cargado",
+            "ha cargado",
+            "hemos cargado",
+            "habéis cargado",
+            "han cargado"
+        ],
+        "preterito-indefinido": [
+            "cargué",
+            "cargaste",
+            "cargó",
+            "cargamos",
+            "cargasteis",
+            "cargaron"
+        ],
+        "preterito-imperfecto": [
+            "cargaba",
+            "cargabas",
+            "cargaba",
+            "cargábamos",
+            "cargabais",
+            "cargaban"
+        ],
+        "futuro-simple": [
+            "cargaré",
+            "cargarás",
+            "cargará",
+            "cargaremos",
+            "cargaréis",
+            "cargarán"
+        ],
+        "presente-progresivo": [
+            "estoy cargando",
+            "estás cargando",
+            "está cargando",
+            "estamos cargando",
+            "estáis cargando",
+            "están cargando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "carga",
+            "usted": "cargue",
+            "vosotros": "cargad",
+            "ustedes": "carguen"
+        },
+        "imperativo-negativo": {
+            "tú": "no cargues",
+            "usted": "no cargue",
+            "vosotros": "no carguéis",
+            "ustedes": "no carguen"
+        },
+        "dutch": "(op)laden"
+    },
+    {
+        "verbo": "suceder",
+        "presente": [
+            "sucedo",
+            "sucedes",
+            "sucede",
+            "sucedemos",
+            "sucedéis",
+            "suceden"
+        ],
+        "preterito-perfecto": [
+            "he sucedido",
+            "has sucedido",
+            "ha sucedido",
+            "hemos sucedido",
+            "habéis sucedido",
+            "han sucedido"
+        ],
+        "preterito-indefinido": [
+            "sucedí",
+            "sucediste",
+            "sucedió",
+            "sucedimos",
+            "sucedisteis",
+            "sucedieron"
+        ],
+        "preterito-imperfecto": [
+            "sucedía",
+            "sucedías",
+            "sucedía",
+            "sucedíamos",
+            "sucedíais",
+            "sucedían"
+        ],
+        "futuro-simple": [
+            "sucederé",
+            "sucederás",
+            "sucederá",
+            "sucederemos",
+            "sucederéis",
+            "sucederán"
+        ],
+        "presente-progresivo": [
+            "estoy sucediendo",
+            "estás sucediendo",
+            "está sucediendo",
+            "estamos sucediendo",
+            "estáis sucediendo",
+            "están sucediendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "sucede",
+            "usted": "suceda",
+            "vosotros": "suceded",
+            "ustedes": "sucedan"
+        },
+        "imperativo-negativo": {
+            "tú": "no sucedas",
+            "usted": "no suceda",
+            "vosotros": "no sucedáis",
+            "ustedes": "no sucedan"
+        },
+        "dutch": "gebeuren, opvolgen"
+    },
+    {
+        "verbo": "conjugar",
+        "presente": [
+            "conjugo",
+            "conjugas",
+            "conjuga",
+            "conjugamos",
+            "conjugáis",
+            "conjugan"
+        ],
+        "preterito-perfecto": [
+            "he conjugado",
+            "has conjugado",
+            "ha conjugado",
+            "hemos conjugado",
+            "habéis conjugado",
+            "han conjugado"
+        ],
+        "preterito-indefinido": [
+            "conjugué",
+            "conjugaste",
+            "conjugó",
+            "conjugamos",
+            "conjugasteis",
+            "conjugaron"
+        ],
+        "preterito-imperfecto": [
+            "conjugaba",
+            "conjugabas",
+            "conjugaba",
+            "conjugábamos",
+            "conjugabais",
+            "conjugaban"
+        ],
+        "futuro-simple": [
+            "conjugaré",
+            "conjugarás",
+            "conjugará",
+            "conjugaremos",
+            "conjugaréis",
+            "conjugarán"
+        ],
+        "presente-progresivo": [
+            "estoy conjugando",
+            "estás conjugando",
+            "está conjugando",
+            "estamos conjugando",
+            "estáis conjugando",
+            "están conjugando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "conjuga",
+            "usted": "conjugue",
+            "vosotros": "conjugad",
+            "ustedes": "conjuguen"
+        },
+        "imperativo-negativo": {
+            "tú": "no conjugues",
+            "usted": "no conjugue",
+            "vosotros": "no conjuguéis",
+            "ustedes": "no conjuguen"
+        },
+        "dutch": "vervoegen, combineren"
+    },
+    {
+        "verbo": "incrementar",
+        "presente": [
+            "incremento",
+            "incrementas",
+            "incrementa",
+            "incrementamos",
+            "incrementáis",
+            "incrementan"
+        ],
+        "preterito-perfecto": [
+            "he incrementado",
+            "has incrementado",
+            "ha incrementado",
+            "hemos incrementado",
+            "habéis incrementado",
+            "han incrementado"
+        ],
+        "preterito-indefinido": [
+            "incrementé",
+            "incrementaste",
+            "incrementó",
+            "incrementamos",
+            "incrementasteis",
+            "incrementaron"
+        ],
+        "preterito-imperfecto": [
+            "incrementaba",
+            "incrementabas",
+            "incrementaba",
+            "incrementábamos",
+            "incrementabais",
+            "incrementaban"
+        ],
+        "futuro-simple": [
+            "incrementaré",
+            "incrementarás",
+            "incrementará",
+            "incrementaremos",
+            "incrementaréis",
+            "incrementarán"
+        ],
+        "presente-progresivo": [
+            "estoy incrementando",
+            "estás incrementando",
+            "está incrementando",
+            "estamos incrementando",
+            "estáis incrementando",
+            "están incrementando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "incrementa",
+            "usted": "incremente",
+            "vosotros": "incrementad",
+            "ustedes": "incrementen"
+        },
+        "imperativo-negativo": {
+            "tú": "no incrementes",
+            "usted": "no incremente",
+            "vosotros": "no incrementéis",
+            "ustedes": "no incrementen"
+        },
+        "dutch": "verhogen, doen toenemen"
+    },
+    {
+        "verbo": "disminuir",
+        "presente": [
+            "disminuyo",
+            "disminuyes",
+            "disminuye",
+            "disminuimos",
+            "disminuís",
+            "disminuyen"
+        ],
+        "preterito-perfecto": [
+            "he disminuido",
+            "has disminuido",
+            "ha disminuido",
+            "hemos disminuido",
+            "habéis disminuido",
+            "han disminuido"
+        ],
+        "preterito-indefinido": [
+            "disminuí",
+            "disminuiste",
+            "disminuyó",
+            "disminuimos",
+            "disminuisteis",
+            "disminuyeron"
+        ],
+        "preterito-imperfecto": [
+            "disminuía",
+            "disminuías",
+            "disminuía",
+            "disminuíamos",
+            "disminuíais",
+            "disminuían"
+        ],
+        "futuro-simple": [
+            "disminuiré",
+            "disminuirás",
+            "disminuirá",
+            "disminuiremos",
+            "disminuiréis",
+            "disminuirán"
+        ],
+        "presente-progresivo": [
+            "estoy disminuyendo",
+            "estás disminuyendo",
+            "está disminuyendo",
+            "estamos disminuyendo",
+            "estáis disminuyendo",
+            "están disminuyendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "disminuye",
+            "usted": "disminuya",
+            "vosotros": "disminuid",
+            "ustedes": "disminuyan"
+        },
+        "imperativo-negativo": {
+            "tú": "no disminuyas",
+            "usted": "no disminuya",
+            "vosotros": "no disminuyáis",
+            "ustedes": "no disminuyan"
+        },
+        "dutch": "afnemen, verminderen"
+    },
+    {
+        "verbo": "alargar",
+        "presente": [
+            "alargo",
+            "alargas",
+            "alarga",
+            "alargamos",
+            "alargáis",
+            "alargan"
+        ],
+        "preterito-perfecto": [
+            "he alargado",
+            "has alargado",
+            "ha alargado",
+            "hemos alargado",
+            "habéis alargado",
+            "han alargado"
+        ],
+        "preterito-indefinido": [
+            "alargué",
+            "alargaste",
+            "alargó",
+            "alargamos",
+            "alargasteis",
+            "alargaron"
+        ],
+        "preterito-imperfecto": [
+            "alargaba",
+            "alargabas",
+            "alargaba",
+            "alargábamos",
+            "alargabais",
+            "alargaban"
+        ],
+        "futuro-simple": [
+            "alargaré",
+            "alargarás",
+            "alargará",
+            "alargaremos",
+            "alargaréis",
+            "alargarán"
+        ],
+        "presente-progresivo": [
+            "estoy alargando",
+            "estás alargando",
+            "está alargando",
+            "estamos alargando",
+            "estáis alargando",
+            "están alargando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "alarga",
+            "usted": "alargue",
+            "vosotros": "alargad",
+            "ustedes": "alarguen"
+        },
+        "imperativo-negativo": {
+            "tú": "no alargues",
+            "usted": "no alargue",
+            "vosotros": "no alarguéis",
+            "ustedes": "no alarguen"
+        },
+        "dutch": "verlengen"
+    },
+    {
+        "verbo": "modificar",
+        "presente": [
+            "modifico",
+            "modificas",
+            "modifica",
+            "modificamos",
+            "modificáis",
+            "modifican"
+        ],
+        "preterito-perfecto": [
+            "he modificado",
+            "has modificado",
+            "ha modificado",
+            "hemos modificado",
+            "habéis modificado",
+            "han modificado"
+        ],
+        "preterito-indefinido": [
+            "modifiqué",
+            "modificaste",
+            "modificó",
+            "modificamos",
+            "modificasteis",
+            "modificaron"
+        ],
+        "preterito-imperfecto": [
+            "modificaba",
+            "modificabas",
+            "modificaba",
+            "modificábamos",
+            "modificabais",
+            "modificaban"
+        ],
+        "futuro-simple": [
+            "modificaré",
+            "modificarás",
+            "modificará",
+            "modificaremos",
+            "modificaréis",
+            "modificarán"
+        ],
+        "presente-progresivo": [
+            "estoy modificando",
+            "estás modificando",
+            "está modificando",
+            "estamos modificando",
+            "estáis modificando",
+            "están modificando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "modifica",
+            "usted": "modifique",
+            "vosotros": "modificad",
+            "ustedes": "modifiquen"
+        },
+        "imperativo-negativo": {
+            "tú": "no modifiques",
+            "usted": "no modifique",
+            "vosotros": "no modifiquéis",
+            "ustedes": "no modifiquen"
+        },
+        "dutch": "wijzigen, modificeren"
+    },
+    {
+        "verbo": "implantar",
+        "presente": [
+            "implanto",
+            "implantas",
+            "implanta",
+            "implantamos",
+            "implantáis",
+            "implantan"
+        ],
+        "preterito-perfecto": [
+            "he implantado",
+            "has implantado",
+            "ha implantado",
+            "hemos implantado",
+            "habéis implantado",
+            "han implantado"
+        ],
+        "preterito-indefinido": [
+            "implanté",
+            "implantaste",
+            "implantó",
+            "implantamos",
+            "implantasteis",
+            "implantaron"
+        ],
+        "preterito-imperfecto": [
+            "implantaba",
+            "implantabas",
+            "implantaba",
+            "implantábamos",
+            "implantabais",
+            "implantaban"
+        ],
+        "futuro-simple": [
+            "implantaré",
+            "implantarás",
+            "implantará",
+            "implantaremos",
+            "implantaréis",
+            "implantarán"
+        ],
+        "presente-progresivo": [
+            "estoy implantando",
+            "estás implantando",
+            "está implantando",
+            "estamos implantando",
+            "estáis implantando",
+            "están implantando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "implanta",
+            "usted": "implante",
+            "vosotros": "implantad",
+            "ustedes": "implanten"
+        },
+        "imperativo-negativo": {
+            "tú": "no implantes",
+            "usted": "no implante",
+            "vosotros": "no implantéis",
+            "ustedes": "no implanten"
+        },
+        "dutch": "invoeren, implanteren"
+    },
+    {
+        "verbo": "reducir",
+        "presente": [
+            "reduzco",
+            "reduces",
+            "reduce",
+            "reducimos",
+            "reducís",
+            "reducen"
+        ],
+        "preterito-perfecto": [
+            "he reducido",
+            "has reducido",
+            "ha reducido",
+            "hemos reducido",
+            "habéis reducido",
+            "han reducido"
+        ],
+        "preterito-indefinido": [
+            "reduje",
+            "redujiste",
+            "redujo",
+            "redujimos",
+            "redujisteis",
+            "redujeron"
+        ],
+        "preterito-imperfecto": [
+            "reducía",
+            "reducías",
+            "reducía",
+            "reducíamos",
+            "reducíais",
+            "reducían"
+        ],
+        "futuro-simple": [
+            "reduciré",
+            "reducirás",
+            "reducirá",
+            "reduciremos",
+            "reduciréis",
+            "reducirán"
+        ],
+        "presente-progresivo": [
+            "estoy reduciendo",
+            "estás reduciendo",
+            "está reduciendo",
+            "estamos reduciendo",
+            "estáis reduciendo",
+            "están reduciendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "reduce",
+            "usted": "reduzca",
+            "vosotros": "reducid",
+            "ustedes": "reduzcan"
+        },
+        "imperativo-negativo": {
+            "tú": "no reduzcas",
+            "usted": "no reduzca",
+            "vosotros": "no reduzcáis",
+            "ustedes": "no reduzcan"
+        },
+        "dutch": "verminderen"
+    },
+    {
+        "verbo": "colonizar",
+        "presente": [
+            "colonizo",
+            "colonizas",
+            "coloniza",
+            "colonizamos",
+            "colonizáis",
+            "colonizan"
+        ],
+        "preterito-perfecto": [
+            "he colonizado",
+            "has colonizado",
+            "ha colonizado",
+            "hemos colonizado",
+            "habéis colonizado",
+            "han colonizado"
+        ],
+        "preterito-indefinido": [
+            "colonicé",
+            "colonizaste",
+            "colonizó",
+            "colonizamos",
+            "colonizasteis",
+            "colonizaron"
+        ],
+        "preterito-imperfecto": [
+            "colonizaba",
+            "colonizabas",
+            "colonizaba",
+            "colonizábamos",
+            "colonizabais",
+            "colonizaban"
+        ],
+        "futuro-simple": [
+            "colonizaré",
+            "colonizarás",
+            "colonizará",
+            "colonizaremos",
+            "colonizaréis",
+            "colonizarán"
+        ],
+        "presente-progresivo": [
+            "estoy colonizando",
+            "estás colonizando",
+            "está colonizando",
+            "estamos colonizando",
+            "estáis colonizando",
+            "están colonizando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "coloniza",
+            "usted": "colonice",
+            "vosotros": "colonizad",
+            "ustedes": "colonicen"
+        },
+        "imperativo-negativo": {
+            "tú": "no colonices",
+            "usted": "no colonice",
+            "vosotros": "no colonicéis",
+            "ustedes": "no colonicen"
+        },
+        "dutch": "koloniseren"
+    },
+    {
+        "verbo": "confirmar",
+        "presente": [
+            "confirmo",
+            "confirmas",
+            "confirma",
+            "confirmamos",
+            "confirmáis",
+            "confirman"
+        ],
+        "preterito-perfecto": [
+            "he confirmado",
+            "has confirmado",
+            "ha confirmado",
+            "hemos confirmado",
+            "habéis confirmado",
+            "han confirmado"
+        ],
+        "preterito-indefinido": [
+            "confirmé",
+            "confirmaste",
+            "confirmó",
+            "confirmamos",
+            "confirmasteis",
+            "confirmaron"
+        ],
+        "preterito-imperfecto": [
+            "confirmaba",
+            "confirmabas",
+            "confirmaba",
+            "confirmábamos",
+            "confirmabais",
+            "confirmaban"
+        ],
+        "futuro-simple": [
+            "confirmaré",
+            "confirmarás",
+            "confirmará",
+            "confirmaremos",
+            "confirmaréis",
+            "confirmarán"
+        ],
+        "presente-progresivo": [
+            "estoy confirmando",
+            "estás confirmando",
+            "está confirmando",
+            "estamos confirmando",
+            "estáis confirmando",
+            "están confirmando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "confirma",
+            "usted": "confirme",
+            "vosotros": "confirmad",
+            "ustedes": "confirmen"
+        },
+        "imperativo-negativo": {
+            "tú": "no confirmes",
+            "usted": "no confirme",
+            "vosotros": "no confirméis",
+            "ustedes": "no confirmen"
+        },
+        "dutch": "bevestigen"
+    },
+    {
+        "verbo": "mandar",
+        "presente": [
+            "mando",
+            "mandas",
+            "manda",
+            "mandamos",
+            "mandáis",
+            "mandan"
+        ],
+        "preterito-perfecto": [
+            "he mandado",
+            "has mandado",
+            "ha mandado",
+            "hemos mandado",
+            "habéis mandado",
+            "han mandado"
+        ],
+        "preterito-indefinido": [
+            "mandé",
+            "mandaste",
+            "mandó",
+            "mandamos",
+            "mandasteis",
+            "mandaron"
+        ],
+        "preterito-imperfecto": [
+            "mandaba",
+            "mandabas",
+            "mandaba",
+            "mandábamos",
+            "mandabais",
+            "mandaban"
+        ],
+        "futuro-simple": [
+            "mandaré",
+            "mandarás",
+            "mandará",
+            "mandaremos",
+            "mandaréis",
+            "mandarán"
+        ],
+        "presente-progresivo": [
+            "estoy mandando",
+            "estás mandando",
+            "está mandando",
+            "estamos mandando",
+            "estáis mandando",
+            "están mandando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "manda",
+            "usted": "mande",
+            "vosotros": "mandad",
+            "ustedes": "manden"
+        },
+        "imperativo-negativo": {
+            "tú": "no mandes",
+            "usted": "no mande",
+            "vosotros": "no mandéis",
+            "ustedes": "no manden"
+        },
+        "dutch": "(op)sturen, verzenden, bevelen, opdragen, de baas zijn, voorschrijven"
+    },
+    {
+        "verbo": "cagar",
+        "presente": [
+            "cago",
+            "cagas",
+            "caga",
+            "cagamos",
+            "cagáis",
+            "cagan"
+        ],
+        "preterito-perfecto": [
+            "he cagado",
+            "has cagado",
+            "ha cagado",
+            "hemos cagado",
+            "habéis cagado",
+            "han cagado"
+        ],
+        "preterito-indefinido": [
+            "cagué",
+            "cagaste",
+            "cagó",
+            "cagamos",
+            "cagasteis",
+            "cagaron"
+        ],
+        "preterito-imperfecto": [
+            "cagaba",
+            "cagabas",
+            "cagaba",
+            "cagábamos",
+            "cagabais",
+            "cagaban"
+        ],
+        "futuro-simple": [
+            "cagaré",
+            "cagarás",
+            "cagará",
+            "cagaremos",
+            "cagaréis",
+            "cagarán"
+        ],
+        "presente-progresivo": [
+            "estoy cagando",
+            "estás cagando",
+            "está cagando",
+            "estamos cagando",
+            "estáis cagando",
+            "están cagando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "caga",
+            "usted": "cague",
+            "vosotros": "cagad",
+            "ustedes": "caguen"
+        },
+        "imperativo-negativo": {
+            "tú": "no cagues",
+            "usted": "no cague",
+            "vosotros": "no caguéis",
+            "ustedes": "no caguen"
+        },
+        "dutch": "schijten, kakken"
+    },
+    {
+        "verbo": "esconderse",
+        "presente": [
+            "me escondo",
+            "te escondes",
+            "se esconde",
+            "nos escondemos",
+            "os escondéis",
+            "se esconden"
+        ],
+        "preterito-perfecto": [
+            "me he escondido",
+            "te has escondido",
+            "se ha escondido",
+            "nos hemos escondido",
+            "os habéis escondido",
+            "se han escondido"
+        ],
+        "preterito-indefinido": [
+            "me escondí",
+            "te escondiste",
+            "se escondió",
+            "nos escondimos",
+            "os escondisteis",
+            "se escondieron"
+        ],
+        "preterito-imperfecto": [
+            "me escondía",
+            "te escondías",
+            "se escondía",
+            "nos escondíamos",
+            "os escondíais",
+            "se escondían"
+        ],
+        "futuro-simple": [
+            "me esconderé",
+            "te esconderás",
+            "se esconderá",
+            "nos esconderemos",
+            "os esconderéis",
+            "se esconderán"
+        ],
+        "presente-progresivo": [
+            "me estoy escondiendo",
+            "te estás escondiendo",
+            "se está escondiendo",
+            "nos estamos escondiendo",
+            "os estáis escondiendo",
+            "se están escondiendo"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "escóndete",
+            "usted": "escóndase",
+            "vosotros": "escondeos",
+            "ustedes": "escóndanse"
+        },
+        "imperativo-negativo": {
+            "tú": "no te escondas",
+            "usted": "no se esconda",
+            "vosotros": "no os escondáis",
+            "ustedes": "no se escondan"
+        },
+        "dutch": "zich verstoppen, zich verschuilen"
+    },
+    {
         "verbo": "imaginarse",
         "presente": [
             "me imagino",
