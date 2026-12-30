@@ -1,5 +1,69 @@
 [
     {
+        "verbo": "enchufar",
+        "presente": [
+            "enchufo",
+            "enchufas",
+            "enchufa",
+            "enchufamos",
+            "enchufáis",
+            "enchufan"
+        ],
+        "preterito-perfecto": [
+            "he enchufado",
+            "has enchufado",
+            "ha enchufado",
+            "hemos enchufado",
+            "habéis enchufado",
+            "han enchufado"
+        ],
+        "preterito-indefinido": [
+            "enchufé",
+            "enchufaste",
+            "enchufó",
+            "enchufamos",
+            "enchufasteis",
+            "enchufaron"
+        ],
+        "preterito-imperfecto": [
+            "enchufaba",
+            "enchufabas",
+            "enchufaba",
+            "enchufábamos",
+            "enchufabais",
+            "enchufaban"
+        ],
+        "futuro-simple": [
+            "enchufaré",
+            "enchufarás",
+            "enchufará",
+            "enchufaremos",
+            "enchufaréis",
+            "enchufarán"
+        ],
+        "presente-progresivo": [
+            "estoy enchufando",
+            "estás enchufando",
+            "está enchufando",
+            "estamos enchufando",
+            "estáis enchufando",
+            "están enchufando"
+        ],
+        "imperativo-afirmativo": {
+            "tú": "enchufa",
+            "usted": "enchufe",
+            "vosotros": "enchufad",
+            "ustedes": "enchufen"
+        },
+        "imperativo-negativo": {
+            "tú": "no enchufes",
+            "usted": "no enchufe",
+            "vosotros": "no enchuféis",
+            "ustedes": "no enchufen"
+        },
+        "dutch": "een stekker insteken/aansluiten, iemand bevoordelen/bevoordeeld worden (vriendjespolitiek)"
+    },
+    {
         "verbo": "contaminar",
         "presente": [
             "contamino",
